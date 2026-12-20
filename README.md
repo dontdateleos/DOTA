@@ -1,7 +1,11 @@
-# piñata
+# Thinkswim
 
-A creative space in Brisbane, for the slow pursuit of things worth keeping.
+The website for Thinkswim, the independent app studio in Brisbane behind **Print Run** and **Uptempo**.
 
-This repo is the static website: `index.html` plus `fonts/`, `assets/`, the favicon and the share image. It's served by GitHub Pages straight from `main`, no build step.
+Served by GitHub Pages at https://dontdateleos.github.io/DOTA/. Plain files, no build step.
 
-The old Dota draft helper lives on the `dota-archive` branch.
+- `index.html`, `motion.js`: the home page and its animation
+- `printrun-support.html`, `printrun-privacy.html`, `uptempo-support.html`, `uptempo-privacy.html`: the pages linked from the App Store
+- `assets/`: logo, font, app screens and demo videos
+
+The previous Piñata site is kept on the `pinata-archive` branch.
