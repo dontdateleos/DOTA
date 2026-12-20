@@ -93,6 +93,10 @@ p{margin:0 0 1em}
 .help a{display:flex;justify-content:space-between;align-items:center;padding:22px 0;margin-right:var(--gap);border-bottom:2px solid var(--k);font:600 22px "Space Grotesk";letter-spacing:-.02em;text-decoration:none}
 .help i{font-style:normal;transition:transform .3s}.help a:hover i{transform:translateX(5px)}
 
+/* why */
+.why h2{margin:14px 0 clamp(26px,3vw,40px);max-width:11em}
+.why .close{margin:clamp(36px,5vw,64px) 0 0;padding-top:24px;border-top:2px solid var(--k);font-weight:700;font-size:clamp(30px,4.4vw,64px);line-height:1;letter-spacing:-.045em}
+.why .close span{color:var(--b)}
 /* testers */
 .testers{scroll-margin-top:100px}
 .testers{margin:clamp(80px,10vw,140px) var(--g) 0;background:var(--b);color:#fff;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:end}
