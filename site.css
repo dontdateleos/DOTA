@@ -93,6 +93,17 @@ p{margin:0 0 1em}
 .help a{display:flex;justify-content:space-between;align-items:center;padding:22px 0;margin-right:var(--gap);border-bottom:2px solid var(--k);font:600 22px "Space Grotesk";letter-spacing:-.02em;text-decoration:none}
 .help i{font-style:normal;transition:transform .3s}.help a:hover i{transform:translateX(5px)}
 
+/* testers */
+.testers{scroll-margin-top:100px}
+.testers{margin:clamp(80px,10vw,140px) var(--g) 0;background:var(--b);color:#fff;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:end}
+.testers h2{font-size:clamp(44px,6vw,88px);margin:12px 0 16px}.testers p{max-width:26em;font-size:18px;margin:0}
+.tb{display:grid;gap:12px}
+.tbtn{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:16px 18px;background:var(--bg);color:var(--k);text-decoration:none;transition:transform .2s}
+.tbtn:hover{transform:translateY(-2px)}.tbtn b{display:block;font-size:24px;letter-spacing:-.03em;line-height:1.05;margin-bottom:4px}
+.tbtn i{font-style:normal;font-size:26px;transition:transform .3s}.tbtn:hover i{transform:translateX(4px)}
+.testers+.foot{margin-top:clamp(40px,5vw,70px)}
+.strip a{text-decoration:none;font-weight:700}.strip a:hover{text-decoration:underline}
+@media (max-width:820px){.testers{grid-template-columns:1fr}}
 /* footer */
 .foot{margin:clamp(80px,10vw,140px) var(--g) 0;border-top:2px solid var(--k);padding-top:clamp(18px,2vw,30px)}
 .foot .wm{font-size:clamp(70px,17vw,252px)}
