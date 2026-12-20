@@ -1,0 +1,52 @@
+(()=>{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// menu
+const mb=document.querySelector('.menu'),sh=document.getElementById('sheet');
+if(mb&&sh)mb.addEventListener('click',()=>{const o=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',!o);sh.hidden=o;document.body.style.overflow=o?'':'hidden'});
+
+// fit the big wordmarks to the space they have
+function fit(){document.querySelectorAll('.wm').forEach(w=>{
+  const box=w.parentElement,t=box.querySelector('.tag'),side=t&&getComputedStyle(box).flexDirection==='row';
+  const avail=box.clientWidth-(side?t.offsetWidth+parseFloat(getComputedStyle(box).columnGap||40):0);
+  const s=document.createElement('span');s.textContent=w.textContent;s.style.cssText='font:inherit;letter-spacing:inherit;position:absolute;visibility:hidden;white-space:nowrap';
+  w.style.fontSize='200px';w.appendChild(s);let f=200*avail/s.offsetWidth;s.remove();
+  if(w.closest('.landing'))f=Math.min(f,innerHeight*.24);w.style.fontSize=f+'px'})}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('resize',fit);
+
+// patterns that move: the check ripples, the fan opens
+const live=new Set();
+const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('in',e.isIntersecting);e.isIntersecting?live.add(e.target):live.delete(e.target)}),{threshold:.15});
+document.querySelectorAll('.pat,.vals .v').forEach(el=>io.observe(el));
+
+function checker(svg){
+  const vb=svg.viewBox.baseVal,w=vb.width,h=vb.height,n=+svg.dataset.n,amp=+svg.dataset.amp,seed0=+svg.dataset.seed,skew=.35,cw=w/n,rows=Math.floor(h/cw)+2;
+  const cells=[];for(let i=-2;i<n+3;i++)for(let j=-1;j<rows;j++)if(!((i+j)%2))cells.push([i,j]);
+  const paths=[...svg.querySelectorAll('path')];
+  return t=>{const seed=seed0+t*.55,a=amp*(1+.25*Math.sin(t*.7));
+    const W=(x,y)=>[x+skew*(h-y)*.5+Math.sin(y/h*Math.PI*1.6+seed)*cw*a*2-skew*h*.25,y+Math.sin(x/w*Math.PI*1.3+seed)*cw*a];
+    cells.forEach(([i,j],k)=>{const p=[W(i*cw,j*cw),W((i+1)*cw,j*cw),W((i+1)*cw,(j+1)*cw),W(i*cw,(j+1)*cw)];
+      paths[k]&&paths[k].setAttribute('d','M'+p.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' L')+'Z')})}}
+function fanner(svg){
+  const vb=svg.viewBox.baseVal,w=vb.width,h=vb.height,n=+svg.dataset.n,R=3*Math.max(w,h),paths=[...svg.querySelectorAll('path')];
+  return (t,open)=>{const a0=-Math.PI/2,sp=Math.PI/2*open*(1+.03*Math.sin(t*.9));
+    paths.forEach((p,m)=>{const k=m*2,A=q=>a0+sp*Math.pow(q/n,1.15),t0=A(k),t1=t0+(A(k+1)-t0)*.62;
+      p.setAttribute('d',`M0 ${h} L${(R*Math.cos(t0)).toFixed(0)} ${(h+R*Math.sin(t0)).toFixed(0)} L${(R*Math.cos(t1)).toFixed(0)} ${(h+R*Math.sin(t1)).toFixed(0)}Z`)})}}
+const movers=[];
+document.querySelectorAll('[data-pat=check]').forEach(s=>movers.push([s,checker(s)]));
+document.querySelectorAll('[data-pat=fan]').forEach(s=>movers.push([s,fanner(s)]));
+if(!still&&movers.length){
+  const t0=performance.now();
+  const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+  (function loop(now){const t=(now-t0)/1000;
+    for(const [s,f] of movers){if(!live.has(s))continue;const hot=s.closest('.door:hover,.appcard:hover')?1.8:1;
+      s._t=(s._t||0)+(1/60)*hot; if(s.dataset.pat==='fan')f(s._t,.04+.96*ease((t-.15)/1.2));else f(s._t)}
+    requestAnimationFrame(loop)})(t0);
+}
+
+// demo videos only play while on screen, and can be paused
+document.querySelectorAll('.vid').forEach(fig=>{const v=fig.querySelector('video'),b=fig.querySelector('.pp');let user=false;
+  if(still){b.textContent='Play';b.setAttribute('aria-label','Play the demo')}
+  new IntersectionObserver(([e])=>{if(e.isIntersecting&&!user&&!still)v.play().catch(()=>{});else v.pause()},{threshold:.4}).observe(v);
+  b.addEventListener('click',()=>{if(v.paused){user=false;v.play();b.textContent='Pause';b.setAttribute('aria-label','Pause the demo')}else{user=true;v.pause();b.textContent='Play';b.setAttribute('aria-label','Play the demo')}})});
+})();
