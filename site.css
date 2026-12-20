@@ -80,7 +80,7 @@ p{margin:0 0 1em}
 .feat{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:clamp(30px,6vw,100px);align-items:start}
 .phone{background:#000;border-radius:clamp(30px,3vw,44px);padding:clamp(8px,.8vw,11px);box-shadow:0 30px 60px -20px rgba(13,13,13,.35);margin:0;position:relative}
 .phone video,.phone img{width:100%;height:auto;border-radius:clamp(22px,2.3vw,34px);background:#111}
-.vid video{aspect-ratio:720/1110}.shot img{aspect-ratio:540/1170;object-fit:cover}
+.vid video{aspect-ratio:720/1110;object-fit:cover}.shot img{aspect-ratio:540/1170;object-fit:cover}
 .pp{position:absolute;right:20px;bottom:20px;border:0;background:rgba(232,233,235,.92);color:var(--k);padding:8px 12px;cursor:pointer}
 .demo{position:sticky;top:110px}
 .feats{list-style:none;padding:0;margin:clamp(26px,3vw,40px) 0 0}
