@@ -1,7 +1,7 @@
 @font-face{font-family:"Space Grotesk";src:url(assets/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Space Mono";src:url(assets/space-mono.woff2) format("woff2");font-weight:400;font-display:swap}
 @view-transition{navigation:auto}
-:root{--bg:#E8E9EB;--k:#0D0D0D;--b:#2340FF;--o:#FF6A13;--g:clamp(18px,2.8vw,40px);--gap:clamp(10px,1.4vw,20px);color-scheme:light}
+:root{--bg:#F3F0E8;--k:#0D0D0D;--b:#2340FF;--o:#FF6A13;--g:clamp(18px,2.8vw,40px);--gap:clamp(10px,1.4vw,20px);color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--bg);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--k);font:400 17px/1.55 "Space Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
