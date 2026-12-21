@@ -1,0 +1,20 @@
+# Read-only: looks up the site's domain from GitHub's side and says where it points. Run by hand.
+name: Domain check
+on:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          D=thinkswim.com.au
+          echo "== nameservers";            dig +short NS $D
+          NS=$(dig +short NS $D | head -1)
+          echo "== A records at the source ($NS)";  dig +short A $D @"$NS"
+          echo "== www at the source";      dig +short www.$D @"$NS"
+          echo "== TXT at the source";      dig +short TXT $D @"$NS"
+          echo "== A records as the public sees them (8.8.8.8, 1.1.1.1)"; dig +short A $D @8.8.8.8; echo --; dig +short A $D @1.1.1.1
+          echo "== what answers on http";   curl -s -m 15 -o /tmp/p.html -w "status %{http_code}, server ip %{remote_ip}\n" http://$D/ || true
+          grep -o -i "<title>[^<]*</title>" /tmp/p.html | head -1 || true
+          grep -o -i "There isn't a GitHub Pages site here\|parked" /tmp/p.html | head -2 || true
