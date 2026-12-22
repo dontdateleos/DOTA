@@ -61,3 +61,6 @@ const at=ev=>{x=ev.clientX;y=ev.clientY;if(!q){q=true;requestAnimationFrame(go)}
 (()=>{const r=document.querySelector('.foot .rise');if(!r||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
 if(r.getBoundingClientRect().top<innerHeight)return;r.classList.add('arm');
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){r.classList.add('up');o.disconnect()}},{rootMargin:'0px 0px -18% 0px'}).observe(r)})();
+
+// until "Enforce HTTPS" is ticked for the site, send anyone who arrives on plain http to the secure address
+if(location.protocol==='http:'&&/(^|\.)thinkswim\.com\.au$/.test(location.hostname))location.replace('https://thinkswim.com.au'+location.pathname+location.search+location.hash);
