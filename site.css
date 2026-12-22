@@ -172,7 +172,7 @@ p{margin:0 0 1em}
 .v{border-top:2px solid var(--k);padding-top:16px}.v h3{margin-top:10px}
 .tb{position:relative;margin-top:44px}.peek{position:absolute;left:14px;bottom:100%;width:min(88%,320px);pointer-events:none;margin-bottom:-1px;line-height:0}.peek svg{display:block;width:100%;height:auto;overflow:hidden}
 @media (max-width:820px){.tb{margin-top:64px}}
-.intro .crest{display:block;width:clamp(150px,15vw,210px);height:auto;overflow:visible;margin:clamp(22px,3vw,36px) 0 0;font-family:"Space Grotesk",sans-serif}
+.intro .crest{display:block;width:clamp(150px,15vw,210px);height:auto;overflow:visible;margin:clamp(22px,3vw,36px) auto 0;font-family:"Space Grotesk",sans-serif}
 .look{transition:transform .22s ease-out}
 .apphead{margin-left:auto;width:clamp(70px,9vw,120px);height:auto;overflow:visible;flex:none}
 .landing .tag{font-size:clamp(20px,2.5vw,36px)}
