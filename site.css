@@ -184,3 +184,7 @@ p{margin:0 0 1em}
 .nav .lrow{display:block;width:104px;height:auto;overflow:visible}
 .nav .lname{font-weight:700;font-size:28px;letter-spacing:-.05em}
 .foot .lrow.big{display:block;width:clamp(190px,36vw,540px);height:auto;overflow:visible;margin:clamp(8px,1.5vw,22px) 0 clamp(6px,1.6vw,26px)}
+/* one head per app (Studio page), and the footer's row rising from behind the name */
+.appheads{margin-top:clamp(22px,3vw,36px);max-width:420px}.appheads .lrow{display:block;width:100%;height:auto;overflow:visible}
+.appheads .lab{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;margin-top:10px;font-size:10px;line-height:1.3}.appheads .lab a{text-decoration:none}.appheads .lab a:hover{text-decoration:underline}.appheads .lab span{opacity:.45}
+.rise{overflow:hidden;padding-top:14px}.rise.arm .lrow{transform:translateY(112%)}.rise.arm.up .lrow{transform:none;transition:transform 1s cubic-bezier(.2,1.25,.35,1)}

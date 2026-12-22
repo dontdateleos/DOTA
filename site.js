@@ -56,3 +56,8 @@ document.querySelectorAll('.vid').forEach(fig=>{const v=fig.querySelector('video
 let x=0,y=0,q=false;const go=()=>{q=false;for(const e of eyes){const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)continue;
 const dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*11;e.style.transform=`translate(${(dx/d*k).toFixed(1)}px,${(dy/d*k*.7).toFixed(1)}px)`}};
 const at=ev=>{x=ev.clientX;y=ev.clientY;if(!q){q=true;requestAnimationFrame(go)}};addEventListener('pointermove',at,{passive:true});addEventListener('pointerdown',at,{passive:true})})();
+
+// the footer's heads come up from behind the name as it scrolls into view
+(()=>{const r=document.querySelector('.foot .rise');if(!r||matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+if(r.getBoundingClientRect().top<innerHeight)return;r.classList.add('arm');
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){r.classList.add('up');o.disconnect()}},{rootMargin:'0px 0px -18% 0px'}).observe(r)})();
