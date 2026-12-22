@@ -159,12 +159,6 @@ p{margin:0 0 1em}
 .doc .ask{max-width:none;background:var(--k);color:var(--bg);padding:clamp(26px,4vw,46px);margin-top:3em}.doc .ask h2{margin:0 0 .4em;font-size:clamp(32px,4vw,52px)}.doc .ask a{color:var(--bg);font-weight:600}.doc .ask p:last-child{margin:0}
 @media (max-width:680px){.doc .qs{grid-template-columns:1fr}}
 
-/* tester block: a hand-cut pair of figures beside the words */
-.testers .tx{position:relative}
-.testers .tx p{max-width:min(26em,calc(100% - clamp(116px,15vw,230px)))}
-.testers .cutout{position:absolute;right:calc(-1*clamp(6px,1vw,14px));bottom:calc(-1*clamp(8px,1vw,16px));width:clamp(104px,14vw,210px);height:auto;fill:var(--k);overflow:visible;pointer-events:none}
-@media (min-width:821px){.testers .cutout{width:clamp(62px,7.6vw,112px);right:0;bottom:0}.testers .tx p{max-width:min(26em,calc(100% - clamp(78px,9vw,132px)))}}
-
 .feats .fsym{width:44px;height:44px;fill:var(--k);overflow:visible;margin-top:-4px}
 .why{position:relative}.mix{position:absolute;right:0;top:clamp(34px,4vw,56px);width:clamp(170px,22vw,320px);overflow:visible;pointer-events:none}.mix g{mix-blend-mode:multiply}
 .join .dark{position:relative}.hello{position:absolute;right:clamp(18px,3vw,40px);top:clamp(18px,3vw,40px);width:clamp(100px,13vw,190px);height:auto;fill:var(--bg);overflow:visible;pointer-events:none}
@@ -180,3 +174,4 @@ p{margin:0 0 1em}
 @media (prefers-reduced-motion:reduce){.blink{animation:none}}
 @media (max-width:820px){.join .art{display:none}}
 .v{border-top:2px solid var(--k);padding-top:16px}.v h3{margin-top:10px}
+.tb{position:relative;margin-top:38px}.peek{position:absolute;left:14px;bottom:100%;width:min(78%,300px);aspect-ratio:1960/330;overflow:hidden;pointer-events:none;margin-bottom:-1px}.peek svg{display:block;width:100%;height:auto;overflow:visible}
