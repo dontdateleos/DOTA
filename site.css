@@ -182,5 +182,5 @@ p{margin:0 0 1em}
 /* the logo: the row of heads over the name */
 .nav .home{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:var(--k);line-height:1}
 .nav .lrow{display:block;width:104px;height:auto;overflow:visible}
-.nav .lname{font-weight:700;font-size:24px;letter-spacing:-.05em;margin-top:1px}
+.nav .lname{font-weight:700;font-size:28px;letter-spacing:-.05em}
 .foot .lrow.big{display:block;width:clamp(190px,36vw,540px);height:auto;overflow:visible;margin:clamp(8px,1.5vw,22px) 0 clamp(6px,1.6vw,26px)}
