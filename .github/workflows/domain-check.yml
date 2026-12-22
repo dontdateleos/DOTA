@@ -15,7 +15,8 @@ jobs:
           echo "== www at the source";      dig +short www.$D @"$NS"
           echo "== TXT at the source";      dig +short TXT $D @"$NS"
           echo "== MX at the source";       dig +short MX $D @"$NS"
-          echo "== MX as the public sees it"; dig +short MX $D @8.8.8.8
+          echo "== MX as the public sees it (8.8.8.8, 1.1.1.1, 9.9.9.9)"; dig +short MX $D @8.8.8.8; echo --; dig +short MX $D @1.1.1.1; echo --; dig +short MX $D @9.9.9.9
+          echo "== how long an empty answer is remembered (SOA)"; dig +short SOA $D @"$NS"; dig +noall +authority MX $D @8.8.8.8 || true
           echo "== mail signing record";    dig +short CNAME sig1._domainkey.$D @"$NS"
           echo "== every record on the bare domain"; dig +noall +answer ANY $D @"$NS" || true
           echo "== A records as the public sees them (8.8.8.8, 1.1.1.1)"; dig +short A $D @8.8.8.8; echo --; dig +short A $D @1.1.1.1
