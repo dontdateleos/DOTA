@@ -158,3 +158,9 @@ p{margin:0 0 1em}
 .doc .qs section{border-top:2px solid var(--k);padding:22px 0 10px}.doc .qs h2{margin:0 0 .5em;font-size:24px}
 .doc .ask{max-width:none;background:var(--k);color:var(--bg);padding:clamp(26px,4vw,46px);margin-top:3em}.doc .ask h2{margin:0 0 .4em;font-size:clamp(32px,4vw,52px)}.doc .ask a{color:var(--bg);font-weight:600}.doc .ask p:last-child{margin:0}
 @media (max-width:680px){.doc .qs{grid-template-columns:1fr}}
+
+/* tester block: a hand-cut pair of figures beside the words */
+.testers .tx{position:relative}
+.testers .tx p{max-width:min(26em,calc(100% - clamp(116px,15vw,230px)))}
+.testers .cutout{position:absolute;right:calc(-1*clamp(6px,1vw,14px));bottom:calc(-1*clamp(8px,1vw,16px));width:clamp(104px,14vw,210px);height:auto;fill:var(--k);overflow:visible;pointer-events:none}
+@media (min-width:821px){.testers .cutout{width:clamp(62px,7.6vw,112px);right:0;bottom:0}.testers .tx p{max-width:min(26em,calc(100% - clamp(78px,9vw,132px)))}}
