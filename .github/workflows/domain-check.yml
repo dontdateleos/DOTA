@@ -14,6 +14,10 @@ jobs:
           echo "== A records at the source ($NS)";  dig +short A $D @"$NS"
           echo "== www at the source";      dig +short www.$D @"$NS"
           echo "== TXT at the source";      dig +short TXT $D @"$NS"
+          echo "== MX at the source";       dig +short MX $D @"$NS"
+          echo "== MX as the public sees it"; dig +short MX $D @8.8.8.8
+          echo "== mail signing record";    dig +short CNAME sig1._domainkey.$D @"$NS"
+          echo "== every record on the bare domain"; dig +noall +answer ANY $D @"$NS" || true
           echo "== A records as the public sees them (8.8.8.8, 1.1.1.1)"; dig +short A $D @8.8.8.8; echo --; dig +short A $D @1.1.1.1
           echo "== what answers on http";   for u in http://$D/ http://$D/print-run.html http://$D/printrun-privacy.html http://$D/uptempo-privacy.html http://www.$D/ https://$D/ https://dontdateleos.github.io/DOTA/printrun-support.html; do curl -s -m 15 -o /tmp/p.html -w "$u -> status %{http_code}, redirect %{redirect_url}\n" $u || echo "$u -> no answer"; done
           grep -o -i "<title>[^<]*</title>" /tmp/p.html | head -1 || true
