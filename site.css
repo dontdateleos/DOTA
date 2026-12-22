@@ -173,3 +173,8 @@ p{margin:0 0 1em}
 .tb{position:relative;margin-top:44px}.peek{position:absolute;left:14px;bottom:100%;width:min(88%,320px);pointer-events:none;margin-bottom:-1px;line-height:0}.peek svg{display:block;width:100%;height:auto;overflow:hidden}
 @media (max-width:820px){.tb{margin-top:64px}}
 .intro .crest{display:block;width:clamp(150px,15vw,210px);height:auto;overflow:visible;margin:clamp(22px,3vw,36px) 0 0;font-family:"Space Grotesk",sans-serif}
+.look{transition:transform .22s ease-out}
+.apphead{margin-left:auto;width:clamp(70px,9vw,120px);height:auto;overflow:visible;flex:none}
+.landing .tag{font-size:clamp(20px,2.5vw,36px)}
+.now{margin-top:18px;line-height:1.7}
+@media (max-width:820px){.landing .tag br.k{display:inline}.apphead{width:50px}}

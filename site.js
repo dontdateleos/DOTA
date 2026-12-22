@@ -50,3 +50,9 @@ document.querySelectorAll('.vid').forEach(fig=>{const v=fig.querySelector('video
   new IntersectionObserver(([e])=>{if(e.isIntersecting&&!user&&!still)v.play().catch(()=>{});else v.pause()},{threshold:.4}).observe(v);
   b.addEventListener('click',()=>{if(v.paused){user=false;v.play();b.textContent='Pause';b.setAttribute('aria-label','Pause the demo')}else{user=true;v.pause();b.textContent='Play';b.setAttribute('aria-label','Play the demo')}})});
 })();
+
+// the heads glance towards the pointer or the last place touched
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const eyes=[...document.querySelectorAll('.look')];if(!eyes.length)return;
+let x=0,y=0,q=false;const go=()=>{q=false;for(const e of eyes){const r=e.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)continue;
+const dx=x-(r.left+r.width/2),dy=y-(r.top+r.height/2),d=Math.hypot(dx,dy)||1,k=Math.min(1,d/160)*11;e.style.transform=`translate(${(dx/d*k).toFixed(1)}px,${(dy/d*k*.7).toFixed(1)}px)`}};
+const at=ev=>{x=ev.clientX;y=ev.clientY;if(!q){q=true;requestAnimationFrame(go)}};addEventListener('pointermove',at,{passive:true});addEventListener('pointerdown',at,{passive:true})})();
