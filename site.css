@@ -192,3 +192,44 @@ p{margin:0 0 1em}
 /* what's new, with the app's head */
 .nw{display:flex;gap:clamp(16px,2.4vw,30px);align-items:flex-start;border-top:2px solid var(--k);padding-top:clamp(18px,2.4vw,28px);max-width:760px}
 .nw .nwh{flex:none;width:clamp(52px,6vw,72px);height:auto;overflow:visible}.nw p{margin:10px 0 0;max-width:60ch}.nw .mono{display:block}
+
+/* app pages: the app sooner, on the pattern's edge */
+.v2 .banner.app{height:clamp(110px,15vw,210px)}
+.v2 .apphero{padding-top:clamp(28px,4vw,56px)}
+.hero{display:grid;grid-template-columns:1fr clamp(240px,25vw,340px);gap:clamp(28px,6vw,100px);align-items:start}
+.v2 .who{border-bottom:2px solid var(--k);padding-bottom:clamp(20px,2.4vw,34px)}
+.v2 .apphero h1{font-size:clamp(46px,7vw,108px)}
+.about{padding-top:24px;max-width:640px}.about .lead{font-size:clamp(23px,2.7vw,38px);line-height:1.15;margin:0 0 .8em}
+.act{margin-bottom:26px}.soon{margin:0}
+.hero .demo{position:relative;top:auto;margin-top:calc(-1*clamp(110px,12vw,190px));z-index:2}
+.v2 .feat{grid-template-columns:minmax(280px,.8fr) 1fr;align-items:stretch}.v2 .feats{margin-top:0}
+.wh{position:sticky;top:110px;align-self:start}.wh .headrow{width:100%;margin-top:clamp(28px,4vw,60px)}
+.phone img,.phone video{box-shadow:0 0 0 1px #3d3d3d}
+.vid{margin-bottom:46px}.pp{right:auto;left:50%;transform:translateX(-50%);bottom:-48px;background:none;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.help{gap:0 var(--gap)}.help a{margin-right:0}
+.nw{max-width:none}.nwt{columns:2;column-gap:clamp(24px,4vw,60px)}.nwt p{break-inside:avoid;margin:0 0 14px;padding-top:10px}
+/* front page: what each one is, always in view */
+@media (min-width:821px){
+ .doors{grid-template-rows:1fr auto;row-gap:0}
+ .door{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+ .door .art{position:relative;inset:auto;overflow:hidden;min-height:0}.door .art svg{position:absolute;inset:0}
+ .door .lab{position:relative;align-content:start;padding:14px 0 6px;transform:none}
+ .door .lab .sub{grid-column:2/-1}
+}
+.door .lab{transform:none}
+/* studio: the heads having an idea */
+.idea{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:2px solid var(--k)}
+.why .idea h2{margin:14px 0 clamp(26px,3vw,40px)}.why .idea+.cols{border-top:0}
+.bighead{flex:none;width:clamp(300px,38vw,560px);height:auto;overflow:hidden;isolation:isolate}
+.intro .crest{margin-top:0;width:clamp(170px,19vw,270px)}
+@media (max-width:820px){
+ .hero,.v2 .feat{grid-template-columns:1fr}.hero .demo{margin:0 auto;max-width:270px;width:100%}
+ .say,.about{display:contents}.hero{gap:20px}
+ .about .lead{order:1;margin:0}.act{order:2;margin:0}.hero .demo{order:3}.more{order:4;margin:0}
+ .wh{position:static}.wh .headrow{margin-top:22px}.nwt{columns:1}
+ .door{height:auto;min-height:0;display:flex;flex-direction:column}.door .art{position:relative;inset:auto;height:84px}
+ .door .lab{position:relative;padding:12px 0 18px;gap:5px 14px}.door .lab .sub{display:block}
+ .doors{gap:0;min-height:0}
+ .idea{flex-direction:column;align-items:flex-start;gap:0}.bighead{width:100%}
+ .intro .crest{margin-top:10px}
+}
