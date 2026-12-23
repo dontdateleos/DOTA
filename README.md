@@ -10,3 +10,9 @@ Served by GitHub Pages at https://dontdateleos.github.io/DOTA/ (it moves to /thi
 - `assets/`: logo, fonts, app screens and demo videos
 
 The previous Piñata site is kept on the `pinata-archive` branch.
+
+Decided 24 December 2026:
+
+- App pages (`<body class="v2">`) open with a short pattern and the app on its edge. simple complex's dots are its own blue; Print Run's fan stays black. The front page's patterns stay black, so the colour is found on the way in.
+- One big moment for the heads per page: three sharing an idea on Studio, four in the mode colours on simple complex, the overlapping row on Print Run.
+- `uptempo.html` still has its old layout and screens. The new page waits on the `uptempo-new-look` branch until the new app is out; it needs a new demo video too.
