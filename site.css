@@ -288,3 +288,6 @@ p{margin:0 0 1em}
 [data-pat=tiles] .rot{transform-box:fill-box;transform-origin:center;transition:transform .8s cubic-bezier(.6,0,.2,1)}
 [data-pat=onedot] circle{transition:fill .5s ease}[data-pat=onedot] circle.on{fill:#FF5A1F}
 @media (prefers-reduced-motion:reduce){[data-pat=tiles] .rot,[data-pat=onedot] circle{transition:none}}
+
+/* Uptempo's green (24 Dec 2026): #03D23B, chosen to sit with the studio orange. Filled shapes only, with ink on it: a few tiles in Uptempo's pattern and the buttons on its page. */
+.btn.grn{background:#03D23B;color:var(--k)}.btn.grn:hover{background:#3BE064}

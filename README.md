@@ -62,3 +62,8 @@ Decided 24 December 2026: the order. Uptempo comes first everywhere, as the main
 Studio (menu, front page, Studio's list, footer). App pages show "Have a look" before "What it does". Studio lists the
 apps straight after the introduction. The testers box on an app's page is for that app alone; Studio's has them all, and
 Dot Points gets one when it has a public test link.
+
+Decided 24 December 2026: Uptempo has a green, #03D23B, picked to sit with the studio orange (the owner's two
+favourite colours). It is for filled shapes with ink on them, never for words or thin lines on the cream: a few
+tiles in Uptempo's pattern are green, and the buttons on Uptempo's page are green (`.btn.grn`). The studio's own
+accent stays the orange, #FF5A1F.
