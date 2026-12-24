@@ -30,3 +30,7 @@ Decided 24 December 2026: simple complex is renamed Blocked Out. On the App Stor
 Planner" with the subtitle "Time blocking, tasks & modes"; on the site it is just Blocked Out, at
 `blocked-out.html`. `simple-complex.html` stays as a redirect so old links keep working. File names in `assets/`
 (sc-*, simplecomplex-*) keep their old names.
+
+Decided 24 December 2026: new app icons. Blocked Out is four tiles, two squares and two quarter-rounds. Uptempo
+is four tiles of curved lanes. Both are flat cream on black like the Print Run fan. The page patterns are
+unchanged: Blocked Out keeps the dots and Uptempo keeps the contour lines.
