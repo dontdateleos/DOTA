@@ -52,3 +52,8 @@ Decided 24 December 2026: new patterns for two apps. Uptempo: a wall of its icon
 where one rounded tile at a time turns a quarter (it was the contour lines). Dot Points: an even grid of dots with one
 orange dot, the full stop from its name, moving from one dot to the next (it was the pulsing dots). Print Run keeps
 the rays and Studio the checks. Both new patterns are moved by `site.js` and are still under Reduce Motion.
+
+Decided 24 December 2026: one orange everywhere, the studio's `#FF5A1F`, on the site and in every app.
+Words on orange are ink `#0D0D0D`, not white (6.2 to 1 against 3.1); white is only for very large numbers.
+Small orange words go on black only; on oat or paper use `#B33407`. Orange leads in Print Run, is the Fuel
+tab in Uptempo and the Admin mode in Dot Points; each app keeps its other colours.
