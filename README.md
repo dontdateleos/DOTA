@@ -25,3 +25,8 @@ Decided 24 December 2026 (Studio v2, branch `studio-heads-over-line`): the Studi
 with the five heads looking over a line, then house rules and the apps as ruled rows. The owner chose this
 knowing it puts the five-head row on a second page; the wordmark still sits under the heads only on the front
 page. The crest is not on this version of the page.
+
+Decided 24 December 2026: simple complex is renamed Blocked Out. On the App Store it is "Blocked Out: Focus Day
+Planner" with the subtitle "Time blocking, tasks & modes"; on the site it is just Blocked Out, at
+`blocked-out.html`. `simple-complex.html` stays as a redirect so old links keep working. File names in `assets/`
+(sc-*, simplecomplex-*) keep their old names.
