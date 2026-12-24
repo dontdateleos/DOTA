@@ -24,4 +24,4 @@ there, by the owner's choice, not the tall yellow one from the logo row.
 Decided 24 December 2026 (Studio v2, branch `studio-heads-over-line`): the Studio page opens on the statement
 with the five heads looking over a line, then house rules and the apps as ruled rows. The owner chose this
 knowing it puts the five-head row on a second page; the wordmark still sits under the heads only on the front
-page. The crest sits centred above "Say hello".
+page. The crest is not on this version of the page.
