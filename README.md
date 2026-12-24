@@ -57,3 +57,8 @@ Decided 24 December 2026: one orange everywhere, the studio's `#FF5A1F`, on the 
 Words on orange are ink `#0D0D0D`, not white (6.2 to 1 against 3.1); white is only for very large numbers.
 Small orange words go on black only; on oat or paper use `#B33407`. Orange leads in Print Run, is the Fuel
 tab in Uptempo and the Admin mode in Dot Points; each app keeps its other colours.
+
+Decided 24 December 2026: the order. Uptempo comes first everywhere, as the main app, then Print Run, Dot Points and
+Studio (menu, front page, Studio's list, footer). App pages show "Have a look" before "What it does". Studio lists the
+apps straight after the introduction. The testers box on an app's page is for that app alone; Studio's has them all, and
+Dot Points gets one when it has a public test link.
