@@ -259,5 +259,5 @@ p{margin:0 0 1em}
 .v3 .feats{columns:2;column-gap:clamp(30px,6vw,100px)}.v3 .feats li{break-inside:avoid}
 @media (max-width:820px){
  .v3 .hero{grid-template-columns:1fr;gap:20px}.v3 .hero .demo{margin:150px auto 0;max-width:250px}
- .v3 .peekhead{width:124%;left:-22%}.v3 .feats{columns:1}.v3 .apphero h1{font-size:clamp(58px,17vw,84px)}
+ .v3 .peekhead{width:124%;left:-22%}.v3 .feats{columns:1}.v3 .apphero h1{font-size:clamp(50px,14.5vw,84px)}
 }
