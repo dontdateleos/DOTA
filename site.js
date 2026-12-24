@@ -4,6 +4,10 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // menu
 const mb=document.querySelector('.menu'),sh=document.getElementById('sheet');
 if(mb&&sh)mb.addEventListener('click',()=>{const o=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',!o);sh.hidden=o;document.body.style.overflow=o?'':'hidden'});
+// a tap on a link in the menu closes it, so a link to a place on this page shows that place
+if(mb&&sh)sh.addEventListener('click',e=>{if(e.target.closest('a')){mb.setAttribute('aria-expanded','false');sh.hidden=true;document.body.style.overflow=''}});
+// arriving at a place on a page (studio.html#contact): the page settles after it loads, so go there again once it has
+if(location.hash.length>1){const go=()=>{const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()};addEventListener('load',()=>{go();setTimeout(go,350);setTimeout(go,1200)})}
 
 // fit the big wordmarks to the space they have
 function fit(){document.querySelectorAll('.wm').forEach(w=>{
