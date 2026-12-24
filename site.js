@@ -64,3 +64,12 @@ new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){r.classList.a
 
 // until "Enforce HTTPS" is ticked for the site, send anyone who arrives on plain http to the secure address
 if(location.protocol==='http:'&&/(^|\.)thinkswim\.com\.au$/.test(location.hostname))location.replace('https://thinkswim.com.au'+location.pathname+location.search+location.hash);
+
+/* the tiles and the orange dot (24 Dec 2026): still under Reduce Motion and while the tab is hidden */
+(()=>{const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('[data-pat=tiles]').forEach(s=>{const o=[...s.querySelectorAll('.rot')];if(!o.length||still)return;
+  setInterval(()=>{if(document.hidden)return;const e=o[Math.floor(Math.random()*o.length)],d=(+e.dataset.deg)+90;e.dataset.deg=d;e.style.transform='rotate('+d+'deg)'},900)});
+document.querySelectorAll('[data-pat=onedot]').forEach(s=>{const h=[...s.querySelectorAll('circle')],c=+s.dataset.cols,rows=h.length/c;let i=+s.dataset.at;if(!h[i])return;h[i].classList.add('on');if(still)return;
+  setInterval(()=>{if(document.hidden)return;const r=Math.floor(i/c),k=i%c,opts=[[r,k+1],[r,k-1],[r+1,k],[r-1,k]].filter(p=>p[0]>=0&&p[0]<rows&&p[1]>=0&&p[1]<c),p=opts[Math.floor(Math.random()*opts.length)];
+    h[i].classList.remove('on');i=p[0]*c+p[1];h[i].classList.add('on')},1100)});
+})();

@@ -47,3 +47,8 @@ Uptempo: upright narrow capitals (Archivo). Dot Points: heavy letters with an or
 All three typefaces are under the SIL Open Font License. The studio's own name, headings and text stay in Space
 Grotesk. The drawings are inline in the pages; a hidden text copy of the name sits beside each for screen readers
 and search.
+
+Decided 24 December 2026: new patterns for two apps. Uptempo: a wall of its icon's tiles, squares and quarter-rounds,
+where one rounded tile at a time turns a quarter (it was the contour lines). Dot Points: an even grid of dots with one
+orange dot, the full stop from its name, moving from one dot to the next (it was the pulsing dots). Print Run keeps
+the rays and Studio the checks. Both new patterns are moved by `site.js` and are still under Reduce Motion.
