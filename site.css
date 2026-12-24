@@ -293,7 +293,6 @@ p{margin:0 0 1em}
 .btn.grn{background:#03D23B;color:var(--k)}.btn.grn:hover{background:#3BE064}
 
 /* small touches of the two accent colours (25 Dec 2026) */
-.landing .tag{border-left:6px solid;border-image:linear-gradient(#FF5A1F 50%,#03D23B 50%) 1}
 .strip span:first-child::before{content:"";display:inline-block;width:1.7em;height:.85em;margin-right:.8em;vertical-align:-.05em;background:linear-gradient(90deg,#FF5A1F 50%,#03D23B 50%)}
 .door .lab>.mono:first-child{background:#FF5A1F;color:var(--k);padding:2px 5px}.door:nth-of-type(even) .lab>.mono:first-child{background:#03D23B}
 .who .mono.st::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.6em;background:#FF5A1F}.who .mono.st.out::before{background:#03D23B}
