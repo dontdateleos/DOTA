@@ -40,3 +40,10 @@ then Blocked Out, is now Dot Points. On the App Store it is "Dot Points: Focus D
 "Time blocking, tasks & modes"; on the site it is Dot Points, at `dot-points.html`, and both old addresses
 redirect there. Its icon is the fan, five rounded petals. Uptempo's icon is the four tiles, two squares and two
 quarter-rounds, for training blocks. The page patterns are unchanged: dots for Dot Points, contour lines for Uptempo.
+
+Decided 24 December 2026: each app's name is set in its own lettering, as a drawing, on its page and on its
+door on the front page. Print Run: heavy plain letters, as on its opening screen (drawn from Inter ExtraBold).
+Uptempo: upright narrow capitals (Archivo). Dot Points: heavy letters with an orange full stop (Schibsted Grotesk).
+All three typefaces are under the SIL Open Font License. The studio's own name, headings and text stay in Space
+Grotesk. The drawings are inline in the pages; a hidden text copy of the name sits beside each for screen readers
+and search.
