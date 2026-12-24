@@ -71,3 +71,8 @@ accent stays the orange, #FF5A1F.
 Decided 25 December 2026: Studio's checks are in two colours, rows of the studio orange and rows of Uptempo's
 green (#03D23B), the owner's two favourite colours. The fills are set on each check in the page; `site.js` only
 moves them.
+
+Decided 25 December 2026: the studio has two accent colours, the orange #FF5A1F and the green #03D23B, matched in
+strength so they sit together. The green is no longer Uptempo's alone: it can go wherever the orange goes, and the
+two should appear near each other so neither sits off on its own. Both are for filled shapes with ink on them, never
+for small words or thin lines on the cream.
