@@ -34,3 +34,9 @@ Planner" with the subtitle "Time blocking, tasks & modes"; on the site it is jus
 Decided 24 December 2026: new app icons. Blocked Out is four tiles, two squares and two quarter-rounds. Uptempo
 is four tiles of curved lanes. Both are flat cream on black like the Print Run fan. The page patterns are
 unchanged: Blocked Out keeps the dots and Uptempo keeps the contour lines.
+
+Decided 24 December 2026 (later the same day, replacing the two notes above): the app that was simple complex,
+then Blocked Out, is now Dot Points. On the App Store it is "Dot Points: Focus Day Planner" with the subtitle
+"Time blocking, tasks & modes"; on the site it is Dot Points, at `dot-points.html`, and both old addresses
+redirect there. Its icon is the fan, five rounded petals. Uptempo's icon is the four tiles, two squares and two
+quarter-rounds, for training blocks. The page patterns are unchanged: dots for Dot Points, contour lines for Uptempo.
