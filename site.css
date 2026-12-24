@@ -277,3 +277,4 @@ p{margin:0 0 1em}
  .s2a{grid-template-columns:70px 1fr auto;gap:4px 14px}.s2a .th{grid-row:1/3}.s2a .mono{grid-column:2}.s2a i{grid-row:1;grid-column:3}
 }
 .st2 .close{margin:clamp(30px,4vw,54px) 0 0;padding-top:24px;border-top:2px solid var(--k);font-weight:700;font-size:clamp(30px,4.4vw,64px);line-height:1;letter-spacing:-.045em}.st2 .close span{color:var(--b)}
+.s2crest{display:flex;justify-content:center}.s2crest .crest{display:block;width:clamp(170px,19vw,270px);height:auto;margin:0}
