@@ -67,3 +67,7 @@ Decided 24 December 2026: Uptempo has a green, #03D23B, picked to sit with the s
 favourite colours). It is for filled shapes with ink on them, never for words or thin lines on the cream: a few
 tiles in Uptempo's pattern are green, and the buttons on Uptempo's page are green (`.btn.grn`). The studio's own
 accent stays the orange, #FF5A1F.
+
+Decided 25 December 2026: Studio's checks are in two colours, rows of the studio orange and rows of Uptempo's
+green (#03D23B), the owner's two favourite colours. The fills are set on each check in the page; `site.js` only
+moves them.
