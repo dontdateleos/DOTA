@@ -84,3 +84,6 @@ out, orange when it is still coming); and each feature line starts with a short 
 
 Decided 25 December 2026: the head behind the phone on the Uptempo page is green (#03D23B), to match its button. Characters and
 cards on the app pages were tried the same day and left off; that work is parked on the `characters` branch.
+
+Decided 25 December 2026: "What it does" on the app pages is five headlines and nothing else. The small print, symbols and
+coloured lines came out because they repeated the captions and made the longest block on each page.
