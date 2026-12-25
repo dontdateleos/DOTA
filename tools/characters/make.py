@@ -5,14 +5,16 @@ hand.woff2 is Covered By Your Grace (SIL Open Font License), only used to draw t
 import json,math,os,random,re,base64,io
 from PIL import Image
 from playwright.sync_api import sync_playwright
-HERE=os.path.dirname(os.path.abspath(__file__));A=os.path.join(HERE,'../../assets/')
+HERE=os.path.dirname(os.path.abspath(__file__));A=os.environ.get('OUT') or os.path.join(HERE,'../../assets/')
 H=json.load(open(HERE+'/heads.json'))
 K='#0D0D0D';O='#FF5A1F';G='#03D23B';C='#F3ECDC';Y='#FFC21A';P='#FF7BAC';B='#2F6BFF';PEN='#1B2FD0'
 S=f'stroke="{K}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"'
+LINE=os.environ.get('LINE','0')=='1'  # LINE=1 puts a black line round the heads
+WEAR=float(os.environ.get('WEAR','1'))  # how worn the ink is
 def hd(k,x,y,s,f,rot=0,asleep=False):
     e=H[k]['e']
     if asleep:e=re.sub(r'<circle cx="([\d.]+)" cy="([\d.]+)" r="[\d.]+"/>',lambda m:f'<rect x="{float(m[1])-20}" y="{float(m[2])-8}" width="36" height="16" rx="8"/>',e)
-    return f'<g transform="translate({x} {y}) scale({s}) rotate({rot} 256 480)"><path d="{H[k]["d"]}" fill="{f}" stroke="{K}" stroke-width="{6/s}" stroke-linejoin="round"/><g fill="{K}" color="{K}">{e}</g></g>'
+    return f'<g transform="translate({x} {y}) scale({s}) rotate({rot} 256 480)"><path d="{H[k]["d"]}" fill="{f}"{f' stroke="{K}" stroke-width="{6/s}" stroke-linejoin="round"' if LINE else ''}/><g class="e" fill="{K}" color="{K}">{e}</g></g>'
 def limb(d,w=15):return f'<path d="{d}" fill="none" stroke="{K}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
 def shoe(x,y,rot=0,flip=1):return f'<g transform="translate({x} {y}) rotate({rot}) scale({flip} 1)"><path d="M-16 -22H12C16 -8 52 -10 56 12V20H-18Z" fill="{C}" stroke="{K}" stroke-width="6" stroke-linejoin="round"/><path d="M-18 13H56" stroke="{K}" stroke-width="6"/></g>'
 def hand(x,y,r=13):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{C}" stroke="{K}" stroke-width="6"/>'
@@ -88,14 +90,19 @@ CROWD=''.join(hd(*a) for a in[('spikes',150,40,.36,B),('flat',315,8,.38,P),('qui
 GRIP=''.join(f'<rect x="{x}" y="{y}" width="24" height="{h}" rx="12" fill="{C}" {S}/>' for x,y,h in[(8,12,46),(32,6,54),(56,8,50)])
 NOTE={'note-up':('easy does it',108),'note-pr':('a very long film',84),'note-dp':('one thing',118)}
 def b64(p):return base64.b64encode(open(p,'rb').read()).decode()
-CSS=f"@font-face{{font-family:SG;src:url(data:font/woff2;base64,{b64(A+'space-grotesk.woff2')});font-weight:300 700}}@font-face{{font-family:HW;src:url(data:font/woff2;base64,{b64(HERE+'/hand.woff2')})}}body{{margin:0;font-size:0}}"
-def ink(s):return f'<filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="{s}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="8"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 -9 0 0 0 7.0" result="h"/><feComposite in="d" in2="h" operator="in"/></filter>'
+CSS=f"@font-face{{font-family:SG;src:url(data:font/woff2;base64,{b64(HERE+'/../../assets/space-grotesk.woff2')});font-weight:300 700}}@font-face{{font-family:HW;src:url(data:font/woff2;base64,{b64(HERE+'/hand.woff2')})}}body{{margin:0;font-size:0}}.eyes *{{visibility:hidden}}.eyes .e *{{visibility:visible}}"
+def ink(s,k=1):
+    # wobble the edge, then wear the ink: fine grain, heavier where a slow, cloudy noise is high
+    a='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0'
+    return (f'<filter id="ink" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency="{.045*k}" numOctaves="2" seed="{s}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="{3.6/k}" result="d"/>'
+     f'<feTurbulence type="fractalNoise" baseFrequency="{.42*k}" numOctaves="2" seed="8"/><feColorMatrix values="{a}" result="f"/><feTurbulence type="fractalNoise" baseFrequency="{.022*k}" numOctaves="2" seed="21"/><feColorMatrix values="{a}" result="l"/>'
+     f'<feComposite in="f" in2="l" operator="arithmetic" k1="0" k2=".5" k3=".5" k4="0"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 -16 {10.6-.6*WEAR}" result="h"/><feComposite in="d" in2="h" operator="in"/></filter>')
 def main():
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'));g=b.new_page()
         def draw(vb,body,w,seed=3):
             _,_,vw,vh=map(float,vb.split());h=round(w*vh/vw);g.set_viewport_size({'width':w,'height':h})
-            g.set_content(f'<style>{CSS}</style><svg width="{w}" height="{h}" viewBox="{vb}">{ink(seed)}<g filter="url(#ink)">{body}</g></svg>');g.evaluate('document.fonts.ready');g.wait_for_timeout(60)
+            g.set_content(f'<style>{CSS}</style><svg width="{w}" height="{h}" viewBox="{vb}">{ink(seed)}<g filter="url(#ink)">{body}</g><g class="eyes">{body}</g></svg>');g.evaluate('document.fonts.ready');g.wait_for_timeout(60)
             return Image.open(io.BytesIO(g.screenshot(omit_background=True)))
         def save(im,n):im.save(A+f'ch-{n}.webp',quality=82,method=6)
         for n,(vb,vw,f) in MOVE.items():
