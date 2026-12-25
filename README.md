@@ -81,3 +81,12 @@ Decided 25 December 2026: small touches of the two accent colours. The rule besi
 two-colour version was tried and taken off the same day); a small two-colour flag sits before "Independent app studio" in the front page's strip; the door
 numbers sit on tabs, orange then green; each app's status label has a small square before it (green when the app is
 out, orange when it is still coming); and each feature line starts with a short tab, orange then green.
+
+## The characters (25 Dec 2026)
+
+Each app page follows one head from top to bottom: holding the phone, doing something on the line under it (running, popcorn, a
+clock), and asleep on the footer. A friend sits on the screenshots, each feature has a drawing, and the testers panel has the gang.
+The page not found screen has one looking for the page that swam off. The front page, Studio, privacy and terms stay without them.
+
+They are drawn by `tools/characters/make.py`, which writes `assets/ch-*.webp`; change that, not the images. Moving ones are four
+frames side by side, stepped by `.spr` in `site.css`, and stay on the first frame under Reduce Motion.

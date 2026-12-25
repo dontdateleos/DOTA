@@ -297,3 +297,23 @@ p{margin:0 0 1em}
 .door .lab>.mono:first-child{background:#FF5A1F;color:var(--k);padding:2px 5px}.door:nth-of-type(even) .lab>.mono:first-child{background:#03D23B}
 .who .mono.st::before{content:"";display:inline-block;width:.75em;height:.75em;margin-right:.6em;background:#FF5A1F}.who .mono.st.out::before{background:#03D23B}
 .feats li{border-top:4px solid;border-image:linear-gradient(90deg,#FF5A1F 0 56px,var(--k) 56px) 1}.feats li:nth-child(even){border-image:linear-gradient(90deg,#03D23B 0 56px,var(--k) 56px) 1}
+
+/* the characters (25 Dec 2026): drawn by tools/characters/make.py. Moving ones are four frames side by side */
+.spr{display:block;background-size:400% 100%;background-repeat:no-repeat;background-position:0 0;animation:spr 1s steps(4) infinite}
+@keyframes spr{to{background-position:133.3333% 0}}
+@media (prefers-reduced-motion:reduce){.spr{animation:none}}
+.grip img{position:absolute;top:-13px;left:16%;width:17.6%;height:auto;background:none;border-radius:0;box-shadow:none}.grip img+img{left:62%}
+.v3 .apphero{position:relative;padding-bottom:clamp(120px,10vw,150px)}
+.scene{position:absolute;left:var(--g);bottom:-3px;display:flex;align-items:flex-end;gap:clamp(20px,3vw,48px)}
+.scene .run{width:230px}.scene .chr{width:270px}.scene .clk{width:280px}
+.note{margin:0 0 34px;width:220px}.note img{display:block;width:100%;height:auto;margin-top:2px}
+.gallery.sat{padding-top:132px;margin-top:clamp(-92px,-6vw,-60px)}.gallery.sat figure{position:relative}
+.sit{position:absolute;z-index:2;left:16%;top:0;width:118px;transform:translateY(-68%);pointer-events:none}.sit.near{display:none}
+.feats .fdraw{width:112px;height:auto;margin-top:-6px}.v3 .feats li{grid-template-columns:112px 1fr;gap:20px;align-items:center}
+.peek img{display:block;width:100%;height:auto}
+.foot.napping{position:relative;margin-top:clamp(150px,15vw,220px)}.nap{position:absolute;right:0;bottom:calc(100% - 3px);width:clamp(210px,24vw,330px)}
+.lostscene{width:min(calc(100% - 2*var(--g)),640px);margin:34px var(--g) -4px}.lostscene+.band{margin-top:0}
+@media (max-width:820px){.v3 .apphero{padding-bottom:0}.scene{position:static;margin:36px 0 -3px;gap:14px}.scene .run{width:43%}.scene .chr{width:46%}.scene .clk{width:50%}.note{width:46%;margin-bottom:24px}
+ .feats .fdraw{width:104px}.v3 .feats li{grid-template-columns:104px 1fr;gap:18px}}
+@media (max-width:640px){.gallery.sat{padding-top:98px;margin-top:-72px}.sit{width:88px;left:10%}.sit.far{display:none}.sit.near{display:block}}
+@media (min-width:821px) and (max-width:1100px){.v3 .apphero{padding-bottom:190px}.scene .run{width:160px}.scene .chr{width:190px}.scene .clk{width:200px}.note{width:180px;margin-bottom:24px}}
