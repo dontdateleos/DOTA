@@ -88,8 +88,8 @@ Each app page follows one head from top to bottom: holding the phone, doing some
 clock), and asleep on the footer. A friend sits on the screenshots, each feature has a drawing, and the testers panel has the gang.
 The page not found screen has one looking for the page that swam off. The front page, Studio, privacy and terms stay without them.
 
-The heads have no black line: they look stamped, with a bit of wear in the ink that stays off the eyes (the `worn` filter on the
-big heads, `ink` in the script for the rest).
+The heads have no black line: they look stamped, with a bit of wear in the ink that stays off the eyes (the big heads are
+`assets/ch-big-*.webp`, with the blinking eyes on top).
 
 They are drawn by `tools/characters/make.py`, which writes `assets/ch-*.webp`; change that, not the images. Moving ones are four
 frames side by side, stepped by `.spr` in `site.css`, and stay on the first frame under Reduce Motion.
