@@ -84,12 +84,11 @@ out, orange when it is still coming); and each feature line starts with a short 
 
 ## The characters (25 Dec 2026)
 
-Each app page follows one head from top to bottom: holding the phone, doing something on the line under it (running, popcorn, a
+Each app page follows one head from top to bottom: peeking over the phone (the plain cut-out head), doing something on the line under it (running, popcorn, a
 clock), and asleep on the footer. A friend sits on the screenshots, each feature has a drawing, and the testers panel has the gang.
 The page not found screen has one looking for the page that swam off. The front page, Studio, privacy and terms stay without them.
 
-The heads have no black line: they look stamped, with a bit of wear in the ink that stays off the eyes (the big heads are
-`assets/ch-big-*.webp`, with the blinking eyes on top).
-
 They are drawn by `tools/characters/make.py`, which writes `assets/ch-*.webp`; change that, not the images. Moving ones are four
 frames side by side, stepped by `.spr` in `site.css`, and stay on the first frame under Reduce Motion.
+
+Tried and taken out the same day: hands gripping the phone, and worn or stamped-looking ink. The ink stays solid.

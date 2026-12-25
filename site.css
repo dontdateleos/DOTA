@@ -302,7 +302,6 @@ p{margin:0 0 1em}
 .spr{display:block;background-size:400% 100%;background-repeat:no-repeat;background-position:0 0;animation:spr 1s steps(4) infinite}
 @keyframes spr{to{background-position:133.3333% 0}}
 @media (prefers-reduced-motion:reduce){.spr{animation:none}}
-.grip img{position:absolute;top:-13px;left:16%;width:17.6%;height:auto;background:none;border-radius:0;box-shadow:none}.grip img+img{left:62%}
 .v3 .apphero{position:relative;padding-bottom:clamp(120px,10vw,150px)}
 .scene{position:absolute;left:var(--g);bottom:-3px;display:flex;align-items:flex-end;gap:clamp(20px,3vw,48px)}
 .scene .run{width:230px}.scene .chr{width:270px}.scene .clk{width:280px}
