@@ -81,3 +81,6 @@ Decided 25 December 2026: small touches of the two accent colours. The rule besi
 two-colour version was tried and taken off the same day); a small two-colour flag sits before "Independent app studio" in the front page's strip; the door
 numbers sit on tabs, orange then green; each app's status label has a small square before it (green when the app is
 out, orange when it is still coming); and each feature line starts with a short tab, orange then green.
+
+Decided 25 December 2026: the head behind the phone on the Uptempo page is green (#03D23B), to match its button. Characters and
+cards on the app pages were tried the same day and left off; that work is parked on the `characters` branch.
