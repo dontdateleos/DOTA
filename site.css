@@ -331,3 +331,17 @@ p.close span,.st2 .close span{color:var(--k);text-decoration:underline;text-deco
 .does.col li:last-child{margin-bottom:0}.does.col+.sec{padding-top:clamp(50px,6vw,90px)}
 .testers.blk{background:var(--k);color:var(--bg)}.testers.blk .tbtn{color:var(--k);box-shadow:0 5px 0 #9A927F}
 .testers.blk .tbtn:hover{box-shadow:0 3px 0 #9A927F}.testers.blk .tbtn:active{box-shadow:0 0 0 #9A927F}
+
+/* Bring your log, questions and search pages */
+.faq{max-width:none}.faq h2{margin:0 0 clamp(20px,3vw,36px)}
+.faq details{border-top:2px solid var(--k)}.faq details:last-child{border-bottom:2px solid var(--k)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0;font-weight:600;font-size:clamp(20px,2vw,26px);letter-spacing:-.02em;line-height:1.2;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:500;font-size:30px;line-height:1;flex:none}.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:0 0 22px;max-width:34em;font-size:18px;line-height:1.5}
+.from{display:block;border-block:2px solid var(--k);padding:clamp(22px,3vw,40px) 0;text-decoration:none;color:var(--k)}
+.from b{display:block;font-size:clamp(30px,4.6vw,64px);letter-spacing:-.04em;line-height:1.08;margin:12px 0 14px;text-wrap:balance}
+.from .go{font-weight:600;font-size:18px;display:flex;justify-content:space-between}
+.apphero h1.words{font-size:clamp(42px,6.2vw,92px);letter-spacing:-.045em;line-height:.98;margin:12px 0 0;text-wrap:balance}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0}.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em 1fr;border-top:2px solid var(--k);padding:20px 0;font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.steps li::before{content:counter(s);font-family:"Space Mono",monospace;font-weight:400}.steps li span{display:block;font-weight:400;font-size:18px;letter-spacing:0;line-height:1.5;margin-top:6px;max-width:34em}
