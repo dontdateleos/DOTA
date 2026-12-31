@@ -77,3 +77,6 @@ document.querySelectorAll('[data-pat=onedot]').forEach(s=>{const h=[...s.querySe
   setInterval(()=>{if(document.hidden)return;const r=Math.floor(i/c),k=i%c,opts=[[r,k+1],[r,k-1],[r+1,k],[r-1,k]].filter(p=>p[0]>=0&&p[0]<rows&&p[1]>=0&&p[1]<c),p=opts[Math.floor(Math.random()*opts.length)];
     h[i].classList.remove('on');i=p[0]*c+p[1];h[i].classList.add('on')},1100)});
 })();
+
+// lets buttons show their pressed state on iPhone
+document.addEventListener('touchstart',function(){},{passive:true});

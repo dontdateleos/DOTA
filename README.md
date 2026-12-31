@@ -87,3 +87,7 @@ cards on the app pages were tried the same day and left off; that work is parked
 
 Decided 25 December 2026: "What it does" on the app pages is five headlines and nothing else. The small print, symbols and
 coloured lines came out because they repeated the captions and made the longest block on each page.
+
+## Analogue touches (31 December 2026)
+
+Six small ones, at the end of `site.css`: paper grain (`assets/grain.webp`), softened ink edges on the big patterns (computers only), printer's marks at the page corners, buttons that press down, pages that slide across like a projector, and catalogue numbers (TS-01 to TS-04). All lettering stays crisp. The slide and the button movement switch off with reduced motion.
