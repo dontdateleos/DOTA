@@ -98,3 +98,6 @@ Uptempo `#03D23B`, Print Run `#FF5A1F`, Dot Points `#FFC21A`. Each app's colour 
 its button, the "What it does" block (`.does.col`), the heads on the black closing box (`.testers.blk`), the strip on its support
 and legal pages (`.band`) and its link picture (`assets/og-*.png`, 1200 x 630; raise `?v=` when one changes).
 The front page keeps its patterns in black. `films-tv-books-games.html` and `tv-time.html` are for people searching, and are not in the menu.
+
+Each app's own pages list only that app's support and legal links in the footer; the Studio and other pages list them all.
+The "Help us test" box is on Uptempo and Studio only.
