@@ -91,3 +91,10 @@ coloured lines came out because they repeated the captions and made the longest 
 ## Analogue touches (31 December 2026)
 
 Six small ones, at the end of `site.css`: paper grain (`assets/grain.webp`), softened ink edges on the big patterns (computers only), printer's marks at the page corners, buttons that press down, pages that slide across like a projector, and catalogue numbers (TS-01 to TS-04). All lettering stays crisp. The slide and the button movement switch off with reduced motion.
+
+## One colour per app (31 Dec 2026)
+
+Uptempo `#03D23B`, Print Run `#FF5A1F`, Dot Points `#FFC21A`. Each app's colour is on its pattern tile beside the name (`.pt`),
+its button, the "What it does" block (`.does.col`), the heads on the black closing box (`.testers.blk`), the strip on its support
+and legal pages (`.band`) and its link picture (`assets/og-*.png`, 1200 x 630; raise `?v=` when one changes).
+The front page keeps its patterns in black. `films-tv-books-games.html` and `tv-time.html` are for people searching, and are not in the menu.

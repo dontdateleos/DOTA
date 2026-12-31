@@ -345,3 +345,7 @@ p.close span,.st2 .close span{color:var(--k);text-decoration:underline;text-deco
 .apphero h1.words{font-size:clamp(42px,6.2vw,92px);letter-spacing:-.045em;line-height:.98;margin:12px 0 0;text-wrap:balance}
 .steps{counter-reset:s;list-style:none;margin:0;padding:0}.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em 1fr;border-top:2px solid var(--k);padding:20px 0;font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-.02em;line-height:1.25}
 .steps li::before{content:counter(s);font-family:"Space Mono",monospace;font-weight:400}.steps li span{display:block;font-weight:400;font-size:18px;letter-spacing:0;line-height:1.5;margin-top:6px;max-width:34em}
+
+/* The app's pattern beside its name */
+.pt{flex:none;display:block;width:84px;height:84px;overflow:hidden}.pt svg{display:block;width:100%;height:100%}
+@media (min-width:821px){.pt{width:clamp(110px,11vw,160px);height:clamp(110px,11vw,160px)}.v3 .who{gap:28px}.v3 .who h1 svg{max-width:100%;height:auto}}
